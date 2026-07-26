@@ -1,31 +1,60 @@
 [
   {
     "id": "mod-higher-math-exam-1",
-    "slug": "final-exam",
-    "title": "高等数学学习与题库训练 核心期末综合自测",
-    "summary": "全面检验您对 高等数学学习与题库训练 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "高等数学基础入门测验",
+    "summary": "覆盖极限计算、导数基本法则与连续可导关系等基础考点，适合入门自测。",
     "difficulty": "easy",
     "questionIds": [
       "mod-higher-math-q-1",
       "mod-higher-math-q-2",
       "mod-higher-math-q-3",
-      "mod-higher-math-q-4",
-      "mod-higher-math-q-5",
-      "mod-higher-math-q-6"
+      "mod-higher-math-q-7",
+      "mod-higher-math-q-8",
+      "mod-higher-math-q-13",
+      "mod-higher-math-q-14",
+      "mod-higher-math-q-24"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-higher-math-exam-2",
-    "slug": "basic-exam",
-    "title": "高等数学学习与题库训练 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "微积分进阶强化测验",
+    "summary": "聚焦洛必达法则、分部积分、微分方程与级数收敛性等进阶主题。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-higher-math-q-1",
-      "mod-higher-math-q-2",
-      "mod-higher-math-q-3"
+      "mod-higher-math-q-4",
+      "mod-higher-math-q-5",
+      "mod-higher-math-q-6",
+      "mod-higher-math-q-10",
+      "mod-higher-math-q-11",
+      "mod-higher-math-q-12",
+      "mod-higher-math-q-16",
+      "mod-higher-math-q-19",
+      "mod-higher-math-q-20",
+      "mod-higher-math-q-22"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-higher-math-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "高等数学综合模拟卷",
+    "summary": "综合多元函数、泰勒展开、中值定理与极值判定等高阶考点的模拟测试。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-higher-math-q-5",
+      "mod-higher-math-q-9",
+      "mod-higher-math-q-12",
+      "mod-higher-math-q-15",
+      "mod-higher-math-q-17",
+      "mod-higher-math-q-18",
+      "mod-higher-math-q-21",
+      "mod-higher-math-q-22",
+      "mod-higher-math-q-23"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
