@@ -2,7 +2,7 @@
   "name": "openskill-module-higher-math",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenSkill Galaxy reusable static learning module template.",
+  "description": "面向大学高等数学专升本考研数学基础复习与工科数学补弱",
   "type": "module",
   "scripts": {
     "dev": "vite",

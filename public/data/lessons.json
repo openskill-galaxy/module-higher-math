@@ -3,66 +3,96 @@
     "id": "mod-higher-math-l-1",
     "courseId": "mod-higher-math-c-1",
     "order": 1,
-    "title": "高等数学学习与题库训练 环境依赖搭建与运行机制",
+    "title": "极限与等价无穷小",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# 高等数学学习与题库训练 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `高等数学学习与题库训练` 的开发实践中，`高等数学学习与题库训练 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 高等数学学习与题库训练 生产实践示例\nconsole.log(\"Initializing 高等数学学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括极限、重要极限、等价无穷小。",
+    "contentMarkdown": "## 例题1 · 重要极限\n\n极限 lim(x→0) sin 3x / x 等于？\n\n- A. 3\n- B. 1\n- C. 0\n- D. 1/3\n\n**参考答案**　A\n\n利用重要极限 lim(x→0) sin u/u = 1：sin 3x/x = 3·(sin 3x/3x)，当 x→0 时 sin 3x/3x → 1，故原极限为 3。常见错误是直接套用 sin x/x=1 得到 1，忽略了内层变量是 3x，需要配出对应的系数。\n\n## 例题2 · 极限\n\nx→0 时，下列哪个无穷小与 x 是等价无穷小？\n\n- A. tan x\n- B. 1 − cos x\n- C. x²\n- D. sin x²\n\n**参考答案**　A\n\nx→0 时常用等价无穷小：tan x ~ x、sin x ~ x、e^x − 1 ~ x、ln(1+x) ~ x，而 1 − cos x ~ x²/2 是二阶无穷小，x² 与 sin x² 也都是二阶无穷小，均比 x 高阶。等价无穷小替换是求极限的高效工具，但只能在乘除因子中整体替换，加减项中直接替换可能出错。",
+    "knowledgePoints": [
+      "hm-kp-0051"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-higher-math-q-1",
+      "mod-higher-math-q-13"
+    ]
   },
   {
     "id": "mod-higher-math-l-2",
     "courseId": "mod-higher-math-c-1",
     "order": 2,
-    "title": "高等数学学习与题库训练 配置文件覆盖与属性解析",
+    "title": "可导性与求导法则",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# 高等数学学习与题库训练 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `高等数学学习与题库训练` 的开发实践中，`高等数学学习与题库训练 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 高等数学学习与题库训练 生产实践示例\nconsole.log(\"Initializing 高等数学学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括连续性、可导性、导数、乘积法则。",
+    "contentMarkdown": "## 例题1 · 可导性\n\n函数 f(x) = |x| 在 x = 0 处的性质是？\n\n- A. 连续但不可导\n- B. 既连续又可导\n- C. 可导但不连续\n- D. 既不连续也不可导\n\n**参考答案**　A\n\n|x| 在 x=0 处极限值等于函数值 0，故连续；但左导数为 −1、右导数为 +1，左右导数不相等，导数不存在。这是「连续不一定可导」的经典反例；而可导必连续，所以 C 这种情形根本不可能存在。\n\n## 例题2 · 乘积法则\n\n设 y = x² · e^x，则 y′ 等于？\n\n- A. (2x + x²)e^x\n- B. 2x · e^x\n- C. x² e^x\n- D. 2x + e^x\n\n**参考答案**　A\n\n由乘积求导法则 (uv)′ = u′v + uv′：y′ = 2x·e^x + x²·e^x = (2x + x²)e^x。B 只对第一个因子求导而漏掉第二项；D 把乘积的导数错误地拆成了导数的和，乘积法则不允许这样操作。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-higher-math-q-2",
+      "mod-higher-math-q-3"
+    ]
   },
   {
     "id": "mod-higher-math-l-3",
     "courseId": "mod-higher-math-c-2",
     "order": 1,
-    "title": "高等数学学习与题库训练 API 接口规范与数据通信",
+    "title": "驻点与极值判定",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# 高等数学学习与题库训练 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `高等数学学习与题库训练` 的开发实践中，`高等数学学习与题库训练 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 高等数学学习与题库训练 生产实践示例\nconsole.log(\"Initializing 高等数学学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括极值、导数应用、驻点。",
+    "contentMarkdown": "## 例题1 · 导数应用\n\n函数 f(x) = x³ − 3x 的极大值点是？\n\n- A. x = −1\n- B. x = 1\n- C. x = 0\n- D. x = √3\n\n**参考答案**　A\n\nf′(x) = 3x² − 3 = 0 得驻点 x = ±1。f″(x) = 6x，f″(−1) = −6 < 0，故 x = −1 是极大值点（极大值 f(−1)=2）；f″(1)=6>0，x=1 是极小值点。x=0 是拐点（f″=0 且凹凸性改变），√3 只是 f 的零点。\n\n## 例题2 · 驻点\n\n判断：f′(x₀) = 0 是可导函数 f 在 x₀ 处取得极值的充分条件。\n\n**参考答案**　错误\n\n错误。f′(x₀)=0 只是可导函数取极值的必要条件（费马引理），不是充分条件。反例：f(x)=x³ 在 x=0 处导数为 0，但函数单调递增，0 不是极值点。判定极值还需结合一阶导数变号或二阶导数符号（f″>0 极小、f″<0 极大）。",
+    "knowledgePoints": [
+      "hm-kp-0280"
+    ],
+    "estimatedMinutes": 10,
+    "practiceQuestionIds": [
+      "mod-higher-math-q-8",
+      "mod-higher-math-q-21"
+    ]
   },
   {
     "id": "mod-higher-math-l-4",
     "courseId": "mod-higher-math-c-2",
     "order": 2,
-    "title": "高等数学学习与题库训练 核心控制器与数据校验机制",
+    "title": "分部积分与定积分",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# 高等数学学习与题库训练 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `高等数学学习与题库训练` 的开发实践中，`高等数学学习与题库训练 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 高等数学学习与题库训练 生产实践示例\nconsole.log(\"Initializing 高等数学学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括不定积分、分部积分、定积分、微积分基本定理。",
+    "contentMarkdown": "## 例题1 · 分部积分\n\n不定积分 ∫ x·cos x dx 等于？\n\n- A. x·sin x + cos x + C\n- B. x·sin x − cos x + C\n- C. −x·sin x + cos x + C\n- D. (x²/2)·sin x + C\n\n**参考答案**　A\n\n分部积分：∫x cos x dx = ∫x d(sin x) = x sin x − ∫sin x dx = x sin x + cos x + C。验证：对 A 求导得 sin x + x cos x − sin x = x cos x，正确。D 错误地把 x 当常数提出后对 cos x 积分，违反了积分运算规则。\n\n## 例题2 · 微积分基本定理\n\n关于定积分的性质与应用，下列说法正确的有？（多选）\n\n- A. 若 f 在 [a,b] 上连续，则 F(x) = ∫ₐˣ f(t)dt 在 [a,b] 上可导且 F′(x) = f(x)\n- B. 奇函数在对称区间 [−a, a] 上的定积分为 0\n- C. 定积分 ∫ₐᵇ f(x)dx 的值与积分变量用 x 还是 t 表示无关\n- D. 被积函数在区间上有一个间断点，则定积分一定不存在\n\n**参考答案**　A、B、C\n\nA 是微积分基本定理（变上限积分求导）；B 是奇偶对称性；C 正确，定积分是数值，积分变量是哑变量。D 错误：有限个第一类间断点（如跳跃间断）的有界函数仍然可积，只有某些无界间断才需要讨论反常积分。",
+    "knowledgePoints": [
+      "hm-kp-0147"
+    ],
+    "estimatedMinutes": 16,
+    "practiceQuestionIds": [
+      "mod-higher-math-q-6",
+      "mod-higher-math-q-16"
+    ]
   },
   {
     "id": "mod-higher-math-l-5",
     "courseId": "mod-higher-math-c-3",
     "order": 1,
-    "title": "高等数学学习与题库训练 缓存优化与垃圾回收调优",
+    "title": "多元函数的偏导与可微",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# 高等数学学习与题库训练 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `高等数学学习与题库训练` 的开发实践中，`高等数学学习与题库训练 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 高等数学学习与题库训练 生产实践示例\nconsole.log(\"Initializing 高等数学学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括偏导数、多元函数、可微性。",
+    "contentMarkdown": "## 例题1 · 多元函数\n\n设 z = x²y + y³，则偏导数 ∂z/∂y 等于？\n\n- A. x² + 3y²\n- B. 2xy + 3y²\n- C. 2xy\n- D. x² + y³\n\n**参考答案**　A\n\n对 y 求偏导时把 x 视为常数：∂(x²y)/∂y = x²，∂(y³)/∂y = 3y²，故 ∂z/∂y = x² + 3y²。B 是对 x 求偏导（∂z/∂x = 2xy）再混入部分结果的混淆项，求偏导时务必明确「对哪个变量求导、其余全部冻结」。\n\n## 例题2 · 偏导数\n\n设二元函数 z = f(x, y) 在点 (x₀, y₀) 的性质，下列说法正确的有？（多选）\n\n- A. 两个偏导数都存在，不能保证 f 在该点连续\n- B. f 在该点可微，则两个偏导数必存在\n- C. 两个偏导数在该点连续，则 f 在该点可微\n- D. 偏导数存在与可微在二元函数中是等价概念\n\n**参考答案**　A、B、C\n\n多元函数中各概念的强弱关系为：偏导数连续 ⇒ 可微 ⇒（偏导存在 且 连续），且反向均不成立。偏导数只反映沿坐标轴方向的变化，即使都存在，函数沿其他方向仍可能不连续（经典反例 f=xy/(x²+y²)）。因此 D 错误——这是一元函数「可导=可微」直觉在多元情形下失效的典型考点。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 16,
+    "practiceQuestionIds": [
+      "mod-higher-math-q-9",
+      "mod-higher-math-q-18"
+    ]
   },
   {
     "id": "mod-higher-math-l-6",
     "courseId": "mod-higher-math-c-3",
     "order": 2,
-    "title": "高等数学学习与题库训练 可观测性日志与分布式链路监控",
+    "title": "级数收敛与泰勒展开",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# 高等数学学习与题库训练 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `高等数学学习与题库训练` 的开发实践中，`高等数学学习与题库训练 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 高等数学学习与题库训练 生产实践示例\nconsole.log(\"Initializing 高等数学学习与题库训练 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括级数、p级数、收敛性、泰勒展开、麦克劳林级数。",
+    "contentMarkdown": "## 例题1 · 收敛性\n\n级数 Σ(n=1→∞) 1/nᵖ（p-级数）收敛的充要条件是？\n\n- A. p > 1\n- B. p ≥ 1\n- C. p > 0\n- D. 对任意 p 都收敛\n\n**参考答案**　A\n\np-级数当且仅当 p>1 时收敛，可由积分判别法证明：∫₁^∞ dx/xᵖ 在 p>1 时收敛。特别注意 p=1 时为调和级数 Σ1/n，虽然通项趋于 0 但级数发散——这说明「通项趋于 0」只是收敛的必要条件而非充分条件。\n\n## 例题2 · 麦克劳林级数\n\ne^x 在 x = 0 处的泰勒展开（麦克劳林级数）前三项是 1 + x + ______（写出第三项）。\n\n**参考答案**　x²/2|x^2/2|x²/2!|x^2/2!|二分之x的平方\n\ne^x = Σ xⁿ/n! = 1 + x + x²/2! + x³/3! + …，第三项为 x²/2。麦克劳林展开是泰勒展开在 x₀=0 处的特例，e^x、sin x、cos x、ln(1+x)、(1+x)^α 五个基本展开式是求极限与近似计算的核心工具，需熟记。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 10,
+    "practiceQuestionIds": [
+      "mod-higher-math-q-11",
+      "mod-higher-math-q-23"
+    ]
   }
 ]

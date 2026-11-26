@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "高等数学学习与题库训练",
+  "name": "OpenSkill Galaxy — 高等数学学习与题库训练",
+  "description": "面向大学高等数学学习者专升本考研数学基础复习工科数学补弱学生提供函数极限连续导数微分中值定理积分多元函数微分方程级数综合计算与证明训练的静态学习模块。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-higher-math/",
+  "scope": "/module-higher-math/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

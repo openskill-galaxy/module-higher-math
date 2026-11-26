@@ -1,68 +1,69 @@
 [
   {
     "id": "mod-higher-math-c-1",
-    "title": "高等数学学习与题库训练 架构原理与初始化",
+    "title": "极限与等价无穷小 / 可导性与求导法则",
     "slug": "course-1",
-    "summary": "深度探索 高等数学学习与题库训练 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖极限、重要极限、等价无穷小、连续性、可导性、导数、乘积法则。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 60,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-higher-math-l-1",
       "mod-higher-math-l-2"
     ],
     "tags": [
-      "高等数学",
       "极限",
+      "重要极限",
+      "等价无穷小",
+      "连续性",
+      "可导性",
       "导数",
-      "积分",
-      "多元函数",
-      "微分方程",
-      "级数"
+      "乘积法则"
     ]
   },
   {
     "id": "mod-higher-math-c-2",
-    "title": "高等数学学习与题库训练 核心机制与开发实战",
+    "title": "驻点与极值判定 / 分部积分与定积分",
     "slug": "course-2",
-    "summary": "掌握 高等数学学习与题库训练 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖极值、导数应用、驻点、不定积分、分部积分、定积分、微积分基本定理。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 60,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-higher-math-l-3",
       "mod-higher-math-l-4"
     ],
     "tags": [
-      "高等数学",
-      "极限",
-      "导数",
-      "积分",
-      "多元函数",
-      "微分方程",
-      "级数"
+      "极值",
+      "导数应用",
+      "驻点",
+      "不定积分",
+      "分部积分",
+      "定积分",
+      "微积分基本定理"
     ]
   },
   {
     "id": "mod-higher-math-c-3",
-    "title": "高等数学学习与题库训练 高级优化与生产部署",
+    "title": "多元函数的偏导与可微 / 级数收敛与泰勒展开",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖偏导数、多元函数、可微性、级数、p级数、收敛性、泰勒展开、麦克劳林级数。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 60,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-higher-math-l-5",
       "mod-higher-math-l-6"
     ],
     "tags": [
-      "高等数学",
-      "极限",
-      "导数",
-      "积分",
+      "偏导数",
       "多元函数",
-      "微分方程",
-      "级数"
+      "可微性",
+      "级数",
+      "p级数",
+      "收敛性",
+      "泰勒展开",
+      "麦克劳林级数"
     ]
   }
 ]
